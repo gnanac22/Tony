@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+
+# TypeScript build cache & Next env types
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Local runtime DB (auto-seeded from src/lib/seedData.ts)
+/data/
+
+# Environment variables
+.env*
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*

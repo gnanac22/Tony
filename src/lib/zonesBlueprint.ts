@@ -1,0 +1,207 @@
+import type { SalonZoneSpec } from "./types";
+
+export const SALON_ZONES: SalonZoneSpec[] = [
+  {
+    id: "overview",
+    order: 1,
+    title: "Grand Atrium & Kinetic Ceiling",
+    subtitle: "Full 360° Architectural Sanctuary",
+    phaseLabel: "Phase 01 · Arrival & Spatial Hero",
+    cameraPosition: [0.35, 2.85, 9.6],
+    cameraTarget: [0, 1.35, -3.2],
+    hotspotPosition: [0, 3.25, 0.2],
+    areaSqFt: "2,600 sq.ft Open Flagship Plan",
+    lightingSpec: "2700K–5500K DALI Tunable Track + Kinetic Brass Ribbon Halo",
+    heroAttraction:
+      "12-meter suspended sculptural champagne-brass wave chandelier floating above an unbroken honed stone runway.",
+    materials: [
+      "Continuous seamless dark terrazzo / honed marble floor with brass inlay zoning strips",
+      "Floor-to-ceiling ribbed walnut acoustic wall baffles",
+      "Anodized brushed champagne brass portal arches framing each experience zone",
+    ],
+    buildChecklist: [
+      "Install 4.2m double-height acoustic coffered ceiling with recessed warm cove LEDs",
+      "Suspend custom kinetic brushed-brass ribbon sculpture centered on the main axis",
+      "Embed flush floor brass sightlines guiding guests from reception to styling & head spa",
+      "Zone scent diffusion (Bergamot, Cedarwood & White Tea) separated between Styling & Spa",
+    ],
+    servicesPerformed: [
+      "Arrival Hospitality & Sensory Decompression",
+      "Digital Lookbook & Trichology Diagnosis",
+    ],
+    avgTicketInr: 4500,
+    defaultCycleDays: 30,
+    designNarrative:
+      "First impression determines brand authority. Guests cross a warm architectural threshold bathed in museum-grade grazing light—zero clutter, visible craftsmanship, and instant spatial clarity across all five experiential zones.",
+  },
+  {
+    id: "reception",
+    order: 2,
+    title: "Reception & Espresso-Champagne Bar",
+    subtitle: "Monolithic Stone Desk + 3D Google Review NFC Pedestal",
+    phaseLabel: "Phase 02 · First Contact & Checkout Retention",
+    cameraPosition: [-3.2, 2.35, 10.6],
+    cameraTarget: [-3.2, 1.05, 6.2],
+    hotspotPosition: [-3.2, 1.75, 6.2],
+    areaSqFt: "380 sq.ft Welcome & Retail Concierge",
+    lightingSpec: "3000K Under-counter Marble Glow + Backlit TONI&GUY Blade Signage",
+    heroAttraction:
+      "Cantilevered monolithic veined marble reception counter paired with an illuminated brass QR/NFC Google Review totem & espresso hospitality bar.",
+    materials: [
+      "Book-matched Nero Marquina / Travertine stone monolith with mitered waterfall edge",
+      "Fluted smoked glass display vitrine with concealed warm LED shelving",
+      "Brushed brass NFC + scannable Google Review desk pedestal",
+    ],
+    buildChecklist: [
+      "Build 3.4m cantilevered stone reception desk with hidden POS & cable trays",
+      "Mount 3D brushed-brass TONI&GUY illuminated brand lettering behind concierge wall",
+      "Place laser-etched brass NFC & QR Google Review pedestal at checkout touchpoint",
+      "Integrate Label.M backlit apothecary retail shelves with tester sink",
+    ],
+    servicesPerformed: [
+      "Express Check-In & Artisanal Espresso/Matcha Service",
+      "Automated Monthly Billing Invoice & Instant Review Solicitation",
+      "Label.M Homecare Prescription",
+    ],
+    avgTicketInr: 3900,
+    defaultCycleDays: 30,
+    designNarrative:
+      "Checkout is where monthly retention begins. Every completed billing triggers a personalized next-month maintenance schedule and invites satisfied guests to tap the illuminated brass pedestal to post a 5-star Google review before stepping out.",
+  },
+  {
+    id: "styling",
+    order: 3,
+    title: "Main Styling Runway",
+    subtitle: "6 Bespoke Halo-Lit Mirrors & Hydraulic Sculpted Chairs",
+    phaseLabel: "Phase 03 · Core Craft & Editorial Cut",
+    cameraPosition: [2.8, 2.2, 5.4],
+    cameraTarget: [-2.6, 1.35, 0.2],
+    hotspotPosition: [-2.8, 2.1, -0.5],
+    areaSqFt: "920 sq.ft Double-Sided Runway",
+    lightingSpec: "4000K–5000K CRI-98 Perimeter Halo Mirrors (Shadow-Free Face Illumination)",
+    heroAttraction:
+      "Arched monolith mirrors floating inside brushed-brass frames with seamless stone ledges, hidden Dyson holsters, and 360° quilted leather hydraulic chairs.",
+    materials: [
+      "2.2m tall arched anti-fog studio glass mirrors with warm diffused outer halo",
+      "Floating honed marble tool shelves with recessed inductive power outlets",
+      "Supple full-grain obsidian leather hydraulic styling chairs on champagne brass bases",
+    ],
+    buildChecklist: [
+      "Wire dedicated high-amperage concealed floor boxes under every styling station",
+      "Install CRI-98 dual-diffused vertical + halo illumination to eliminate under-eye shadows",
+      "Integrate pull-out brushed-steel styling tool drawers & magnetic scissor trays",
+      "Position subtle QR mirror-corner badges linking to stylist portfolio & Google Review",
+    ],
+    servicesPerformed: [
+      "Creative Director Restyle & Signature Blowdry",
+      "Brazilian Keratin Silk Ritual",
+      "Men's Precision Fade & Editorial Finish",
+    ],
+    avgTicketInr: 5200,
+    defaultCycleDays: 35,
+    designNarrative:
+      "Every guest sees themselves in editorial magazine lighting. High-CRI halo mirrors flatter skin tone while revealing true hair texture and color accuracy, driving higher organic selfies and referrals.",
+  },
+  {
+    id: "color-lab",
+    order: 4,
+    title: "Color Alchemy Lab & Mixing Bar",
+    subtitle: "Backlit Pigment Gallery & Digital Scale Bar",
+    phaseLabel: "Phase 04 · High-Margin Color Theatre",
+    cameraPosition: [1.6, 2.1, 2.8],
+    cameraTarget: [5.5, 1.4, -0.4],
+    hotspotPosition: [5.4, 1.9, -0.4],
+    areaSqFt: "340 sq.ft Theatrical Dispensing Bar",
+    lightingSpec: "5500K True-Daylight CRI-98 Canopy + Warm Backlit Bottle Niches",
+    heroAttraction:
+      "Floor-to-ceiling illuminated pigment apothecary wall displaying 120+ color tubes like fine fragrance bottles around a marble mixing island.",
+    materials: [
+      "Backlit fluted glass & blackened steel apothecary shelving",
+      "Chemical-resistant sintered stone mixing countertop with undermount prep sink",
+      "Precision digital color scales & smart dispensing tablet docks",
+    ],
+    buildChecklist: [
+      "Build open 'Color Theatre' bar so clients watch custom formulas blended like bespoke perfumery",
+      "Install dedicated 5500K CRI-98 overhead canopy for exact undertone calibration",
+      "Include automatic formula logging tied to client profile for exact monthly gloss refills",
+      "Add ventilated extraction hood hidden inside ceiling baffle for zero ammonia odor",
+    ],
+    servicesPerformed: [
+      "Editorial Balayage & Smartbond Gloss",
+      "Global Color & Seamless Root Touch-Up",
+      "Custom Toner & Bond-Building Treatments",
+    ],
+    avgTicketInr: 10500,
+    defaultCycleDays: 30,
+    designNarrative:
+      "Color is the highest LTV engine of the salon. Turning mixing into visible luxury theatre justifies premium Creative Director pricing and naturally feeds a 30-day gloss & root-maintenance billing cycle.",
+  },
+  {
+    id: "head-spa",
+    order: 5,
+    title: "Japanese Head Spa & Backwash Sanctuary",
+    subtitle: "Reclining Ceramic Loungers & Micro-Mist Halo Basins",
+    phaseLabel: "Phase 05 · Acoustic Decompression Sanctuary",
+    cameraPosition: [-3.2, 2.0, -5.35],
+    cameraTarget: [-3.6, 0.95, -8.3],
+    hotspotPosition: [-3.6, 1.6, -7.4],
+    areaSqFt: "480 sq.ft Sound-Isolated Spa Zone",
+    lightingSpec: "2700K Dimmable Cove Ceiling + Starlight Acoustic Timber Canopy",
+    heroAttraction:
+      "Three zero-gravity full-recline wash beds beneath glowing brass waterfall halo arches with gentle warm micro-mist vapour & acoustic slatted timber ceiling.",
+    materials: [
+      "Ergonomic zero-gravity upholstered wash loungers with heated leg rests",
+      "Deep sculpted matte-black ceramic basins with arched brass waterfall halo rings",
+      "Sound-absorbing walnut baffle ceiling + dimmable perimeter floor grazing",
+    ],
+    buildChecklist: [
+      "Isolate zone acoustically with timber slat dividers and dedicated gentle ambient audio",
+      "Install thermostatic waterfall halo arches & micro-mist steam generators per bed",
+      "Use concealed warm toe-kick floor lighting so reclining guests never face glare",
+      "Integrate digital scalp microscope camera display for pre/post ritual proof",
+    ],
+    servicesPerformed: [
+      "Japanese Misty Head Spa & Scalp Detox",
+      "Swedish, Balinese & Deep Tissue Massages (+15m Steam)",
+      "Chakra Herbal Scrub & Wrap · Reflexology & Head Oil Massage",
+    ],
+    avgTicketInr: 5800,
+    defaultCycleDays: 25,
+    designNarrative:
+      "Once guests recline beneath the warm waterfall mist in dimmed sanctuary lighting, stress vanishes. Trichology before/after comparisons make 25–30 day recurring spa memberships effortless.",
+  },
+  {
+    id: "vip-suite",
+    order: 6,
+    title: "VIP Bridal & Black Card Suite",
+    subtitle: "Fluted Glass Privacy Sanctuary & Retail Vitrine",
+    phaseLabel: "Phase 06 · High-Ticket Private Atelier",
+    cameraPosition: [2.2, 2.1, -3.2],
+    cameraTarget: [5.0, 1.3, -6.8],
+    hotspotPosition: [4.8, 1.8, -6.8],
+    areaSqFt: "480 sq.ft Private Enclosure + Retail Gallery",
+    lightingSpec: "Selectable 2700K Candlelight / 4000K Editorial / 5500K Bridal Preview",
+    heroAttraction:
+      "Ribbed architectural fluted-glass enclosure with private champagne lounge, oversized gold-framed theatrical mirror, and museum-lit Label.M flagship vitrines.",
+    materials: [
+      "Floor-to-ceiling fluted reed glass in slender champagne-brass mullions",
+      "Bouclé curved lounge sofa & marble coffee plinth for bridal entourages",
+      "Museum-grade illuminated glass display pedestals for luxury hair tools & serums",
+    ],
+    buildChecklist: [
+      "Frame suite in acoustic fluted glass with motorized linen sheer drape for total privacy",
+      "Install tunable vanity lighting simulating evening reception vs daylight photography",
+      "Dedicate private refreshment chiller & velvet jewelry/accessory valet tray",
+      "Connect VIP visits directly to Black Card concierge follow-ups & priority booking",
+    ],
+    servicesPerformed: [
+      "VIP Couture Bridal & Editorial Trials",
+      "Jeannot Ceuticals, Lotus & Brillare Clinical Facials",
+      "Luxury Manicure/Pedicure, Nail Extensions & Luxury Waxing",
+    ],
+    avgTicketInr: 18500,
+    defaultCycleDays: 30,
+    designNarrative:
+      "Designed for brides, executives, and high-value transformations—commanding 3× average ticket size with private hospitality, tunable event lighting, and curated retail upsells.",
+  },
+];
